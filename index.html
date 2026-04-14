@@ -1,0 +1,149 @@
+Berikut adalah codingan portofolio yang sangat estetik dengan tema **"Digital Artisan"** menggunakan Flexbox, animasi modern, dan fitur unik:
+
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Digital Artisan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">✦ Digital Artisan</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="https://www.dicoding.com/users/erlanggafaidzsuharto/academies" target="_blank">Profil Dicoding</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Aside - Profile Section -->
+        <aside>
+            <img src="aset/WhatsApp Image 2026-04-14 at 11.07.15 AM.jpeg" alt="Profile Picture" class="profile-img">
+            <div class="profile-info">
+                <h3>Erlangga Faidz Suharto</h3>
+                <p class="title">Fullstack Developer</p>
+                <ul class="contact-list">
+                    <li class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>erlanggatelkomerlan@gmail.com</span>
+                    </li>
+                    <li class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+62 895-2600-8547</span>
+                    </li>
+                    <li class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Lampung, Indonesia</span>
+                    </li>
+                    <li class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <span>github.com/erlangga</span>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main>
+            <!-- Hero Section -->
+            <section class="hero" id="home">
+                <h1>Crafting Digital Excellence</h1>
+                <p>Mengubah ide menjadi pengalaman digital yang memukau dengan kode yang bersih, desain yang elegan, dan performa optimal.</p>
+                <a href="#projects" class="cta-button">Lihat Karya Saya</a>
+            </section>
+
+            <!-- Projects Section -->
+            <section class="articles" id="projects">
+                <article>
+                    <h2>🚀 E-Commerce Platform</h2>
+                    <p>Platform e-commerce modern dengan fitur real-time inventory, payment gateway integration, dan admin dashboard yang responsif. Dibangun dengan MERN Stack.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">Tailwind</span>
+                    </div>
+                </article>
+
+                <article>
+                    <h2>🎨 Portfolio Showcase</h2>
+                    <p>Website portofolio interaktif dengan animasi 3D, particle effects, dan PWA capabilities. Fokus pada user experience dan performa loading super cepat.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">GSAP</span>
+                    </div>
+                </article>
+
+                <article>
+                    <h2>📱 Mobile Banking App</h2>
+                    <p>Aplikasi mobile banking dengan biometrik authentication, real-time transaction tracking, dan push notification system. Native Android development.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Kotlin</span>
+                        <span class="tech-tag">Firebase</span>
+                        <span class="tech-tag">Room DB</span>
+                        <span class="tech-tag">Retrofit</span>
+                    </div>
+                </article>
+            </section>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <p>&copy; 2026 Erlangga Faidz Suharto. Made with ❤️ for creating amazing digital experiences.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-dribbble"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Scroll Progress Bar
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.pageYOffset;
+            const docHeight = document.body.offsetHeight - window.innerHeight;
+            const scrollPercent = (scrollTop / docHeight) * 100;
+            document.getElementById('scrollProgress').style.width = scrollPercent + '%';
+        });
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(102, 126, 234, 0.95)';
+                header.style.backdropFilter = 'blur(20px)';
+            }
